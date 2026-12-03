@@ -47,7 +47,7 @@ visualized in Tableau to build the dashboards.
   likely because the last month has incomplete data.
 
 ## Dashboard Preview
-![Debit and Credit Transaction Analysis](01_Debit_Credit_Transaction_Analysis/screenshots/debit_credit_dashboard.png)
+![Debit and Credit Transaction Analysis](debit_credit_dashboard.png)
 
 ---
 
@@ -81,7 +81,7 @@ visualized in Tableau to build the dashboards.
   portfolio has no credit grade.
 
 ## Dashboard Preview
-![Loan Portfolio and Credit Risk Analysis](02_Loan_Portfolio_Credit_Risk_Analysis/screenshots/loan_portfolio_dashboard.png)
+![Loan Portfolio and Credit Risk Analysis](loan_portfolio_dashboard.png)
 
 ---
 
